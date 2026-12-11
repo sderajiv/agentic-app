@@ -25,7 +25,7 @@ class ChatResponse(BaseModel):
 @app.get("/")
 def root():
     """Basic info for humans and health checks."""
-    return {"name": "AI Agent API", "version": "1.0.0"}
+    return {"name": "AI Agent API", "version": "1.0.1", "status": "ok"}
 
 @app.get("/health")
 def health():
