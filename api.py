@@ -11,7 +11,7 @@ load_dotenv()  # for local dev, load .env file into os.environ
 log = logging.getLogger("agent-api")
 logging.basicConfig(level=logging.INFO)
 
-app = FastAPI(title="AI Agent API", version="1.0.0")
+app = FastAPI(title="AI Agent API", version="1.0.1")
 
 
 class ChatRequest(BaseModel):
